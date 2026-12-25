@@ -1,0 +1,1 @@
+const fs=require("fs");const entry="Nine snoozes. Even I started dreaming.";const outDir=process.env.MAKEFUN_OUTPUT_DIR||"/output";fs.mkdirSync(outDir,{recursive:true});fs.writeFileSync(outDir+"/entry.txt",entry+"\n","utf8");process.stdout.write(entry+"\n");
